@@ -1,0 +1,10 @@
+{
+  "description": "Organize estudos, tarefas, schedules, and goals, track focused study time and progress, and create useful reports in one personal academic productivity hub.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
